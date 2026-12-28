@@ -1,0 +1,29 @@
+{
+  "name": "porter-social-ads",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-social-ads",
+      "displayName": "Social Ads by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Find signs of creative fatigue in social ads across Meta Ads, TikTok Ads and LinkedIn Ads. Compare frequency, CTR and CPA to prioritize creatives for review.",
+      "category": "marketing",
+      "tags": [
+        "social-ads",
+        "paid-social",
+        "meta-ads",
+        "facebook-ads",
+        "instagram-ads",
+        "tiktok-ads"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-social-ads-plugin",
+      "license": "LicenseRef-Proprietary"
+    }
+  ]
+}
