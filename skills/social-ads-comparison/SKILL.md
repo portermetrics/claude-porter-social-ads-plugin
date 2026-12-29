@@ -17,4 +17,4 @@ description: Compare social ads across Meta, TikTok, LinkedIn, Pinterest, Snapch
 | Clicks to the site | `inline_link_clicks` (Meta), `clicks` (TikTok, LinkedIn) |
 | Fatigue | `frequency` with `ctr`, by ad and week |
 
-Every `query_data` call names its `connector`. When one source fails, show the others and say which one is missing.
+Every `query_data` call names its `connector`. The same account can be listed once per company, with the same data: any connected one works. When one source fails, show the others and say which one is missing.
