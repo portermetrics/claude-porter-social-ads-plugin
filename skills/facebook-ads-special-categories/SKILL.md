@@ -23,4 +23,4 @@ With a category declared:
 
 When the user asks for something forbidden, say which part cannot be done, why, and what the closest valid campaign is. Let the message and the creative speak to the intended group instead of the targeting.
 
-- `references/categories.md`: When the brief is housing, loans / credit / financial products, employment, politics or gambling, facebook_ads.campaign_create must declare the special ad category, and e
+- `references/categories.md`: When the brief is housing, loans / credit / financial products, employment, politics or gambling: how to declare the special ad category and which targeting it restricts

@@ -9,7 +9,7 @@ Four steps: account, plan, approval, creation.
 
 1. **Account.** `list_accounts(connector="facebook-ads", query="<name>")`.
 2. **Plan.** Call `execute_action(action="facebook_ads_build.campaign_preview", account_id=..., params={...})` with the whole campaign as one structure. It writes nothing and looks up cities, interests, the Page, the pixel and forms by itself, so no other lookup is needed.
-3. **Approval.** `ok`: write the plan in your reply (account, objective, budget, audience, placements, ad text and warnings, from `summary_for_user`) and ask for one yes. The user does not see tool results, so a reply that only says the plan is ready shows nothing. `needs_user`: ask only what `problems` lists. `blocked`: apply each `fix`, or explain what cannot be built. When the user already approved this exact plan in the request, continue.
+3. **Approval.** `ok`: write the plan in your reply (account, objective, budget, audience, placements, ad text and warnings, from `summary_for_user`) and ask for one yes. The user does not see tool results, so a reply that only says the plan is ready shows nothing. `needs_user`: ask only what `problems` lists. `blocked`: apply each `fix`, or explain what cannot be built. When the user already approved this exact plan with its budget in the request, show it and continue.
 4. **Creation.** Call `execute_action(action="facebook_ads_build.campaign_create", account_id=..., params={...})`. Send the same structure with the `build_id` and `plan_hash` of the plan. Report the ids and that the campaign is PAUSED.
 
 ## Structure
