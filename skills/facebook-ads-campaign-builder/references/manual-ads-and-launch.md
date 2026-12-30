@@ -21,7 +21,7 @@ params={name, adset_id, page_id, message, headline, description?, link,
   (not `call_to_action`) — 15 legal values in `references/buttons.md`. UTMs go in `url_tags`
   as a bare query string (`utm_source=facebook&utm_medium=paid`).
 - Exactly one of `image_hash` / `picture` / `video_id` for a single-creative ad. Several images
-  or videos in one ad, carousel, per-placement assets → `references/several-images-or-videos.md`.
+  or videos in one ad, carousel, per-placement assets → `references/several-creatives.md`.
 - Video ad: a thumbnail `image_hash` is REQUIRED (1443226) and `description` is refused (1443050).
 - LEADS: `lead_gen_form_id` goes here, and `link` is STILL required (2061015) and must be an
   external URL — a facebook.com link trips 1815316.

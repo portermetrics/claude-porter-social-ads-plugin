@@ -49,7 +49,7 @@
   `rule_url_contains` or `rule_event` (reuse one from `facebook_ads.customaudience_list` if it
   exists); lookalikes: `get_knowledge`, "lookalikes", which also covers the value-based customer list
   (`is_value_based` + a `LOOKALIKE_VALUE` column) and its `custom_ratio` lookalike.
-- Dynamic creative, carousel, several videos, per-placement assets: `several-images-or-videos` in the facebook-ads-campaign-builder skill.
+- Dynamic creative, carousel, several videos, per-placement assets: `several-creatives` in the facebook-ads-campaign-builder skill.
 - Custom conversions.
 - Promoting (boosting) an EXISTING post with its likes and comments, Instagram-only posts and Reels
   included: `facebook_ads.ad_create` with `object_story_id` (Facebook post) or

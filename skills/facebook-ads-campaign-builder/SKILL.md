@@ -55,5 +55,5 @@ Read these only when the one-call plan cannot express the request.
 - `references/params-ad-set.md`: params ad set
 - `references/params-ad.md`: params ad
 - `references/params-lead-form.md`: params lead form
-- `references/several-images-or-videos.md`: several images or videos
+- `references/several-creatives.md`: several images or videos
 - `references/buttons.md`: buttons

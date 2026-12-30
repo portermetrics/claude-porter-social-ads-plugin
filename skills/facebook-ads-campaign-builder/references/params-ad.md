@@ -19,7 +19,7 @@ Required: `name`, `adset_id` (immutable), `page_id` (optional only with `object_
 | `product_set_id` | string | Catalog ad: Meta shows one card per product of the set (the ad set's set). `headline` / `description` / `message` take placeholders (`{{product.name}}`, `{{product.price}}`). The cover goes in `child_attachments`; top-level `image_hash` / `picture` / `video_id` and `cards` are rejected with it — `references/catalog.md`. |
 | `multi_share_optimized` / `multi_share_end_card` | boolean | Carousel options, default true. |
 | `instagram_actor_id` | string | Instagram account for IG placements (placement customisation needs a real one — 1772103). |
-| `image_hashes`, `video_ids`, `dca_*`, `asset_customization_rules` | arrays | Several assets in one ad — `references/several-images-or-videos.md`. |
+| `image_hashes`, `video_ids`, `dca_*`, `asset_customization_rules` | arrays | Several assets in one ad — `references/several-creatives.md`. |
 | `status` | string | send `PAUSED`; never create `ACTIVE`. |
 
 **Video ads** (`video_id` set): Porter writes `headline` into `video_data.title` and moves `link`

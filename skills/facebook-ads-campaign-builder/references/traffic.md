@@ -12,7 +12,7 @@
   (`utm_source=facebook&utm_medium=paid`), not baked into `link`. CTA `LEARN_MORE` by default,
   `SHOP_NOW` / `GET_OFFER` for commerce.
 - Stories / Reels perform better with a 9:16 asset: per-placement assets are in
-  `references/several-images-or-videos.md`.
+  `references/several-creatives.md`.
 
 **Ad set** — `facebook_ads.adset_create`:
 

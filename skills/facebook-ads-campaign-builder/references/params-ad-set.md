@@ -12,7 +12,7 @@
 | `daily_budget_amount` / `lifetime_budget_amount` | ABO | The user's number — `budgets` in the facebook-ads-campaign-editing skill. Lifetime needs `end_time`. |
 | `bid_strategy` / `bid_value` | no | Porter defaults to `LOWEST_COST_WITHOUT_CAP`; `COST_CAP` / `LOWEST_COST_WITH_BID_CAP` need `bid_value` (money, the user's number). |
 | `start_time` / `end_time` | no | ISO 8601; start not in the past. |
-| `is_dynamic_creative` | no | Structural, fixed at create — `references/several-images-or-videos.md`. |
+| `is_dynamic_creative` | no | Structural, fixed at create — `references/several-creatives.md`. |
 | `status` | no | send `PAUSED`; never create `ACTIVE`. |
 
 **Targeting (flat; Porter nests it)**
