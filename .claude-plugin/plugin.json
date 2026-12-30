@@ -1,7 +1,7 @@
 {
   "name": "porter-social-ads",
   "displayName": "Social Ads by Porter Metrics",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "license": "LicenseRef-Proprietary",
   "description": "Find signs of creative fatigue in social ads across Meta Ads, TikTok Ads and LinkedIn Ads. Compare frequency, CTR and CPA to prioritize creatives for review.",
   "author": {
